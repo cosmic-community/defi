@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    font-feature-settings: 'tnum';
+  }
+  code {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+}
